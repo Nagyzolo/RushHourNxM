@@ -1,0 +1,27 @@
+# Maven
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# VS Code
+.vscode/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Operációs rendszer
+.DS_Store
+Thumbs.db
+
+# Naplók, adatbázis, mentések
+*.log
+*.mv.db
+*.trace.db
+mentes.txt
